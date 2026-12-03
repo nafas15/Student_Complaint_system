@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Voice — Welcome</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="page-welcome">
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand-link" aria-label="Student Voice Home">
+        <img src="/assets/ruhuna-crest.svg" alt="University of Ruhuna Crest" class="brand-crest" />
+        <span class="brand-name-wrap">
+          <svg class="brand-diamond" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true">
+            <polygon points="12 2 22 12 12 22 2 12" />
+            <polygon points="12 7.5 16.5 12 12 16.5 7.5 12" />
+          </svg>
+          <span class="brand-name">STUDENT VOICE</span>
+        </span>
+      </a>
+
+      <div class="header-faculty">Faculty of Science · University of Ruhuna</div>
+
+      <div class="header-actions">
+        <button type="button" class="header-link-btn" data-action="open-track-modal">Track a case</button>
+        <button type="button" class="btn btn-staff" data-action="open-staff-modal">Staff login</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="welcome-main">
+    <section class="hero-card" aria-labelledby="welcome-heading">
+      <h1 id="welcome-heading" class="hero-title">Student complaints &amp; grievances</h1>
+      <p class="hero-subtitle">Raise a concern, follow its progress, and connect with the people helping you.</p>
+      <div class="hero-actions">
+        <a href="/verify-details" class="btn btn-primary">Submit a case</a>
+        <button type="button" class="btn btn-secondary" data-action="open-track-modal">Track my case</button>
+      </div>
+    </section>
+
+    <section class="steps-overview" aria-label="How it works">
+      <article class="step-feature">
+        <h2 class="step-feature-title">
+          <span class="step-feature-num">01</span>
+          <span>Verify your details</span>
+        </h2>
+        <p class="step-feature-desc">No account needed. Enter your registration and contact details to get started.</p>
+      </article>
+
+      <article class="step-feature">
+        <h2 class="step-feature-title">
+          <span class="step-feature-num">02</span>
+          <span>Tell us what happened</span>
+        </h2>
+        <p class="step-feature-desc">Choose complaint or grievance, explain your concern, and upload evidence.</p>
+      </article>
+
+      <article class="step-feature">
+        <h2 class="step-feature-title">
+          <span class="step-feature-num">03</span>
+          <span>Stay informed</span>
+        </h2>
+        <p class="step-feature-desc">Track updates, communicate securely, and share your feedback.</p>
+      </article>
+    </section>
+
+    <section class="guidelines-section" aria-labelledby="guidelines-heading">
+      <h2 id="guidelines-heading" class="guidelines-heading">User guidelines</h2>
+      <div class="guidelines-card">
+        <button type="button" class="guideline-lang-btn" data-lang="en">English</button>
+        <button type="button" class="guideline-lang-btn guideline-lang-btn--si" data-lang="si">සිංහල</button>
+        <button type="button" class="guideline-lang-btn" data-lang="ta">தமிழ்</button>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/welcome.js"></script>
+</body>
+</html>

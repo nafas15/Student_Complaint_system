@@ -1,0 +1,6 @@
+# Local SQLite database files (recreated from schema.sql and seed.sql)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3

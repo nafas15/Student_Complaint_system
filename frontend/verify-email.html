@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Voice — Verify email code</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="page-flow">
+  <header class="site-header">
+    <div class="header-inner header-inner--compact-left">
+      <a href="/" class="brand-link" aria-label="Student Voice Home">
+        <img src="/assets/ruhuna-crest.svg" alt="University of Ruhuna Crest" class="brand-crest brand-crest--large" />
+        <span class="brand-name">STUDENT VOICE</span>
+      </a>
+
+      <div class="header-faculty">Faculty of Science · University of Ruhuna</div>
+
+      <div class="header-actions">
+        <button type="button" class="header-link-btn" data-action="open-track-modal">Track a case</button>
+        <button type="button" class="btn btn-staff" data-action="open-staff-modal">Staff login</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flow-main">
+    <nav class="stepper" aria-label="Case submission progress">
+      <span class="stepper-item is-active">01 Verify details</span>
+      <span class="stepper-item">02 Write your case</span>
+      <span class="stepper-item">03 Review &amp; submit</span>
+    </nav>
+
+    <div class="flow-heading-block">
+      <h1 class="flow-title">Verify your email</h1>
+      <p id="verify-email-subtitle" class="flow-subtitle">Enter the code sent to s•••••@example.com.</p>
+    </div>
+
+    <section class="form-card form-card--email" aria-label="Email verification form">
+      <form id="verify-email-form" novalidate>
+        <div class="field-group">
+          <label for="verificationCode" class="field-label">Verification code</label>
+          <input
+            id="verificationCode"
+            name="verificationCode"
+            type="text"
+            inputmode="numeric"
+            maxlength="6"
+            class="field-input field-input--otp"
+            placeholder="- - - - - -"
+            autocomplete="one-time-code"
+            required
+          />
+        </div>
+
+        <div id="email-status" class="status-banner" role="alert"></div>
+
+        <div class="form-actions">
+          <button id="verify-continue-btn" type="submit" class="btn btn-primary">Verify &amp; continue</button>
+        </div>
+
+        <div class="email-links-row">
+          <button id="resend-code-btn" type="button" class="text-link-btn">Resend code</button>
+          <span class="text-link-dot" aria-hidden="true">·</span>
+          <a id="change-email-link" href="/verify-details" class="text-link-btn">Change email address</a>
+        </div>
+
+        <p class="form-helper form-helper--compact">Incorrect or expired code? Request a new code and try again.</p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/verify-email.js"></script>
+</body>
+</html>

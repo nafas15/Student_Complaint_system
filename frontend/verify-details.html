@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Student Voice — Verify student details</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body class="page-flow">
+  <header class="site-header">
+    <div class="header-inner header-inner--compact-left">
+      <a href="/" class="brand-link" aria-label="Student Voice Home">
+        <img src="/assets/ruhuna-crest.svg" alt="University of Ruhuna Crest" class="brand-crest brand-crest--large" />
+        <span class="brand-name">STUDENT VOICE</span>
+      </a>
+
+      <div class="header-faculty">Faculty of Science · University of Ruhuna</div>
+
+      <div class="header-actions">
+        <button type="button" class="header-link-btn" data-action="open-track-modal">Track a case</button>
+        <button type="button" class="btn btn-staff" data-action="open-staff-modal">Staff login</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flow-main">
+    <nav class="stepper" aria-label="Case submission progress">
+      <span class="stepper-item is-active">01 Verify details</span>
+      <span class="stepper-item">02 Write your case</span>
+      <span class="stepper-item">03 Review &amp; submit</span>
+    </nav>
+
+    <div class="flow-heading-block">
+      <h1 class="flow-title">Verify your details</h1>
+      <p class="flow-subtitle">You do not need to create an account.</p>
+    </div>
+
+    <section class="form-card form-card--details" aria-label="Student verification form">
+      <form id="verify-details-form" novalidate>
+        <div class="details-grid">
+          <div class="field-group">
+            <label for="registrationNumber" class="field-label">Student registration number</label>
+            <input
+              id="registrationNumber"
+              name="registrationNumber"
+              type="text"
+              class="field-input"
+              placeholder="e.g. SC/2023/12345"
+              autocomplete="off"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="fullName" class="field-label">Full name</label>
+            <input
+              id="fullName"
+              name="fullName"
+              type="text"
+              class="field-input"
+              placeholder="Enter your full name"
+              autocomplete="name"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="email" class="field-label">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              class="field-input"
+              placeholder="student@example.com"
+              autocomplete="email"
+              required
+            />
+          </div>
+
+          <div class="field-group">
+            <label for="contactNumber" class="field-label">Contact number</label>
+            <input
+              id="contactNumber"
+              name="contactNumber"
+              type="tel"
+              class="field-input"
+              placeholder="07X XXX XXXX"
+              autocomplete="tel"
+              required
+            />
+          </div>
+        </div>
+
+        <p class="form-helper">We'll send a one-time verification code to your email.</p>
+
+        <div id="details-status" class="status-banner" role="alert"></div>
+
+        <div class="form-actions">
+          <button id="send-code-btn" type="submit" class="btn btn-primary">Send verification code</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="/js/app.js"></script>
+  <script type="module" src="/js/verify-details.js"></script>
+</body>
+</html>

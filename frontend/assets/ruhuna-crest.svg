@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img" aria-label="University of Ruhuna Crest">
+  <defs>
+    <path id="topArc" d="M 30,100 A 70,70 0 1,1 170,100" />
+    <path id="bottomArc" d="M 24,106 A 76,76 0 0,0 176,106" />
+  </defs>
+
+  <!-- Outer maroon border -->
+  <circle cx="100" cy="100" r="97" fill="#5A0B0B" />
+  <!-- Golden ring background -->
+  <circle cx="100" cy="100" r="91" fill="#F2B705" stroke="#3D0606" stroke-width="2" />
+  <!-- Inner ring border -->
+  <circle cx="100" cy="100" r="62" fill="#F6C523" stroke="#5A0B0B" stroke-width="3" />
+  <circle cx="100" cy="100" r="57" fill="none" stroke="#5A0B0B" stroke-width="1.2" />
+
+  <!-- Subtle scalloped inner motif -->
+  <g stroke="#7A2E0E" stroke-width="1.4" fill="none" opacity="0.75">
+    <line x1="100" y1="45" x2="100" y2="95" />
+    <line x1="100" y1="95" x2="62" y2="62" />
+    <line x1="100" y1="95" x2="138" y2="62" />
+    <line x1="100" y1="95" x2="50" y2="85" />
+    <line x1="100" y1="95" x2="150" y2="85" />
+    <line x1="100" y1="95" x2="77" y2="51" />
+    <line x1="100" y1="95" x2="123" y2="51" />
+  </g>
+
+  <!-- Rising sun halo behind oil lamp -->
+  <circle cx="100" cy="102" r="28" fill="#FFE066" stroke="#5A0B0B" stroke-width="1.6" />
+
+  <!-- Flame -->
+  <path d="M100 66 C108 79, 109 92, 100 100 C91 92, 92 79, 100 66 Z" fill="#D95D14" stroke="#4A0808" stroke-width="1.8" />
+  <path d="M100 76 C104 84, 104 92, 100 97 C96 92, 96 84, 100 76 Z" fill="#FFF099" />
+
+  <!-- Traditional Sri Lankan oil lamp (Pahana) / base -->
+  <path d="M68 108 Q100 120 132 108 L124 116 Q100 126 76 116 Z" fill="#D48806" stroke="#4A0808" stroke-width="2" />
+  <rect x="95" y="117" width="10" height="20" rx="3" fill="#D48806" stroke="#4A0808" stroke-width="2" />
+  <path d="M74 140 Q100 132 126 140 L132 146 Q100 140 68 146 Z" fill="#C47804" stroke="#4A0808" stroke-width="2" />
+
+  <!-- Side decorative leaves -->
+  <path d="M58 118 C48 105, 50 85, 62 76 C59 92, 62 106, 70 116 Z" fill="#E39D0E" stroke="#4A0808" stroke-width="1.4" />
+  <path d="M142 118 C152 105, 150 85, 138 76 C141 92, 138 106, 130 116 Z" fill="#E39D0E" stroke="#4A0808" stroke-width="1.4" />
+
+  <!-- Curved Sinhala ring text -->
+  <text fill="#4A0808" font-family="'Noto Sans Sinhala', 'Iskoola Pota', sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.5">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">ප්‍රඥාවෙන් පහන් වේවා</textPath>
+  </text>
+  <text fill="#4A0808" font-family="'Noto Sans Sinhala', 'Iskoola Pota', sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.5">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">රුහුණ විශ්වවිද්‍යාලය</textPath>
+  </text>
+</svg>
